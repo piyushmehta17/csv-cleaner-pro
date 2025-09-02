@@ -1,0 +1,5 @@
+OrderID,Customer,Amount,Date,Region
+1,Alice,120.0,2025-08-01 00:00:00, North
+2,Bob,80.0,,South
+3,Charlie,0.0,2025-08-03 00:00:00,East
+4,David,150.0,,West

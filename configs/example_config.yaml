@@ -1,0 +1,12 @@
+cleaning_rules:
+  - action: trim_whitespace
+    columns: ["Customer"]
+  - action: remove_duplicates
+  - action: fill_missing
+    column: "Amount"
+    value: "0"
+  - action: convert_dtype
+    column: "Amount"
+    dtype: "float"
+  - action: parse_dates
+    column: "Date"

@@ -1,0 +1,6 @@
+OrderID,Customer,Amount,Date,Region
+1, Alice ,$120,2025-08-01, North
+2,Bob,$80,2025/08/02,South
+3,Charlie,,2025-08-03,East
+3,Charlie,,2025-08-03,East
+4,David,$150,08-04-2025,West
